@@ -45,6 +45,24 @@ Além do pipeline principal com Regressão Logística, Random Forest, XGBoost, `
 - **Oversampling com SMOTE** integrado em um `ImbPipeline` com `StandardScaler` e Regressão Logística.
 - **Undersampling** (balanceamento 1:1 entre fraudes e transações normais no treino) aplicado ao Random Forest.
 
+## Tecnologias e bibliotecas
+
+- Python
+
+- Pandas
+
+- NumPy
+
+- Matplotlib
+
+- Scikit-learn
+
+- XGBoost
+
+- Imbalanced-learn
+
+- SHAP
+
 ## Considerações finais
 
 O projeto explora os desafios de classificação em conjuntos de dados desbalanceados, demonstrando a importância da escolha das métricas de avaliação, do tratamento dos dados e do ajuste dos modelos para a identificação de transações fraudulentas.
